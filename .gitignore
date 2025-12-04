@@ -48,3 +48,4 @@ build.log
 .bsp
 /.bloop/
 /.metals/
+.github/workflows/.DS_Store
